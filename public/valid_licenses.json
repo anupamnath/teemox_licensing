@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:21:45.198344+00:00",
+  "updated_at": "2026-12-10T16:26:32.772519+00:00",
   "schema_version": 1,
   "TEEMOX_MAILER": {
     "valid": [
@@ -28,12 +28,8 @@
       "147556482c21456eb4c08e5c91887f10",
       "1c2d593c326444ecb160ca2d9a66e305"
     ],
-    "revoked": [
-      "981f9ad1e69e45cdb555ca632c7fb8fc"
-    ],
-    "revoked_at": {
-      "981f9ad1e69e45cdb555ca632c7fb8fc": "2026-12-02T23:56:44.021632+00:00"
-    }
+    "revoked": [],
+    "revoked_at": {}
   },
   "ZOHO_CALENDAR": {
     "valid": [
